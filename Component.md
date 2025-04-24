@@ -2,7 +2,7 @@ In the **ksIotFrameworkLib**, a **component** is a core building block designed 
 
 ## Requirements
 
-A component must derive from `ksf::ksComponent` and use `KSF_RTTI_DECLARATIONS` on top of class definition. This macro creates object identification functionality, implementing methods such as `::isA<Type>()` or `as<Type>()`.
+A component must derive from `ksf::ksComponent` and use `KSF_RTTI_DECLARATIONS` on top of class definition. This macro creates object identification functionality, implementing methods such as `isA<Type>()` or `as<Type>()`.
 
 ```cpp
 class ksMqttConnector : public ksComponent
