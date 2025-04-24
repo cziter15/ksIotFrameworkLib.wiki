@@ -4,6 +4,6 @@
 
 [Application](Application)
 
-[Components](Components)
+[Component](Component)
 
 # Components
