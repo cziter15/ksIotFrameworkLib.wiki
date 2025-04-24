@@ -2,6 +2,8 @@ Application rotator is an object that spawns applications in a carousel-like man
 
 When one application is unable to start or requested termination (by returning false from one of it's init methods, or loop method), then the rotator will release application's resources and instantiate next defined application.
 
+## Usage
+
 The rotator can be instantiated using `KSF_IMPLEMENT_APP_ROTATOR` macro, as follows:
 
 ```cpp
@@ -33,3 +35,7 @@ KSF_IMPLEMENT_APP_ROTATOR
 ```
 
 The contents above are typically the contents of your `main.cpp` file.
+
+## Few words about Arduino Core
+
+App Rotator also implements `setup()` and `loop()` Arduino methods.
