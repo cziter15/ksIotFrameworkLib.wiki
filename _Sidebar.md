@@ -1,7 +1,9 @@
 # Application core
 
-[AppRotator](Approtator)
+[App Rotator](Approtator)
+
 [Application](Application)
+
 [Components](Components)
 
 # Components
