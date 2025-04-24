@@ -1,5 +1,7 @@
 Welcome, and thank you for exploring **ksIotFrameworkLib** — a composition-oriented Internet of Things framework built on top of the **Arduino core**, specifically targeting **ESP32** and **ESP8266** microcontrollers.
 
+> Use the sidebar to explore different aspects of the framework. 
+
 Designed to accelerate development and improve maintainability, `ksIotFrameworkLib` takes care of the essential plumbing — from network setup to configuration and communication — so you can focus on delivering your application logic.
 
 ## 🔣 What is ksIotFrameworkLib?
