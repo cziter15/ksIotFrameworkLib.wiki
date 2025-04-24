@@ -31,3 +31,5 @@ KSF_IMPLEMENT_APP_ROTATOR
 	config::ZigbeeGatewayConfig
 )
 ```
+
+The contents above are typically the contents of your `main.cpp` file.
