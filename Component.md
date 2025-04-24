@@ -1,4 +1,4 @@
-In the **ksIotFrameworkLib**, a **component** is a core building block designed to provide modular and reusable functionality for IoT applications. Components are used to encapsulate specific features or behaviors, allowing developers to structure their applications in a clean and organized manner.
+A **component** is a core building block designed to provide modular and reusable functionality for IoT applications. Components are used to encapsulate specific features or behaviors, allowing developers to structure their applications in a clean and organized manner.
 
 ## Important
 
