@@ -1,6 +1,6 @@
 # Application core
 
-[App Rotator](Approtator)
+[App Rotator](App-Rotator)
 
 [Application](Application)
 
