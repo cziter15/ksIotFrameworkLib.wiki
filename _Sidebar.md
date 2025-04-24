@@ -1,3 +1,5 @@
 # Basic
+[Components](Components)
+
 
 # Components
