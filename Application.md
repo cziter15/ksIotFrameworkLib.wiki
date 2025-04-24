@@ -1,4 +1,4 @@
-An **Application** in the **ksIotFrameworkLib** is an object that integrates and orchestrates various components of the framework to achieve specific functionality for an IoT device.
+An **Application** is an object that integrates and orchestrates various components of the framework to achieve specific functionality for an IoT device.
 
 The Application serves as the **entry point**, where components such as WiFi setup, MQTT configuration, and telemetry handling work together to form a complete IoT solution. It defines the high-level logic, behavior, and interactions between the components, enabling developers to focus on their specific use case.
 
