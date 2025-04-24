@@ -11,3 +11,19 @@ class ksMqttConnector : public ksComponent
 // ...
 
 ```
+
+## Component States
+
+A component has different states to help decouple logic execution and support two-stage initialization. Thanks to the `postInit()` method, you can find components that are already initialized and then safely call functions that depend on that state.
+
+- **NotInitialized**  
+  The component has not yet been initialized.
+
+- **Initialized**  
+  The component has been initialized. This state is reached after `init()` is called from the `NotInitialized` state.
+
+- **Active**  
+  The component is actively working. This state is entered after `postInit()` is called from the `Initialized` state.
+
+- **ToRemove**  
+  The component is marked to be removed during the next update cycle (removal order is dependent).
