@@ -7,5 +7,5 @@
 [Component](Component)
 
 # Components
-See component source files
-No detailed documentation planned
+* See component source files
+* No detailed documentation planned
