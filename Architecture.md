@@ -26,45 +26,44 @@ Applications can gracefully fall back to alternative modes (like configuration a
 
 ```
 ┌─────────────────────────────────────────────────────────────┐
-│                    Arduino Framework                          │
-│  (ESP32/ESP8266 Core + C++ Runtime)                         │
+│                    Arduino Framework                        │
+│            (ESP32/ESP8266 Core + C++ Runtime)               │
 └─────────────────────────────────────────────────────────────┘
                               │
                               ▼
 ┌─────────────────────────────────────────────────────────────┐
-│                   Application Rotator                        │
-│  - Manages application lifecycle                             │
-│  - Handles failover between apps                             │
-│  - Implements setup() and loop() for Arduino                │
+│                   Application Rotator                       │
+│         - Manages application lifecycle                     │
+│         - Handles failover between apps                     │
+│         - Implements setup() and loop() for Arduino         │
 └─────────────────────────────────────────────────────────────┘
                               │
               ┌───────────────┴───────────────┐
               ▼                               ▼
 ┌──────────────────────┐         ┌──────────────────────┐
 │  Main Application    │         │  Config Application  │
-│  (Device Logic)     │         │  (Setup Assistant)    │
+│  (Device Logic)      │         │  (Setup Assistant)   │
 └──────────────────────┘         └──────────────────────┘
               │                               │
               └───────────────┬───────────────┘
                               ▼
 ┌─────────────────────────────────────────────────────────────┐
-│                    Component Manager                           │
-│  - Component lifecycle management                             │
-│  - Dependency resolution                                      │
-│  - State transitions                                          │
+│                    Component Manager                        │
+│              - Component lifecycle management               │
+│              - Dependency resolution                        │
+│              - State transitions                            │
 └─────────────────────────────────────────────────────────────┘
                               │
               ┌───────────────┼───────────────┐
               ▼               ▼               ▼
 ┌─────────────────┐ ┌─────────────────┐ ┌─────────────────┐
-│  ksWifiConnector│ │  ksMqttConnector │ │  ksDevicePortal  │
-│                 │ │                 │ │                 │
+│  ksWifiConnector│ │ ksMqttConnector │ │  ksDevicePortal │
 └─────────────────┘ └─────────────────┘ └─────────────────┘
         │                    │                    │
         ▼                    ▼                    ▼
 ┌─────────────────────────────────────────────────────────────┐
-│                   Hardware & Network                          │
-│  (WiFi, MQTT, WebSockets, Files, GPIO)                      │
+│                   Hardware & Network                        │
+│           (WiFi, MQTT, WebSockets, Files, GPIO)             │
 └─────────────────────────────────────────────────────────────┘
 ```
 
@@ -79,37 +78,37 @@ ksIotFrameworkLib/
 ├── src/ksf/
 │   ├── Core Framework
 │   │   ├── ksApplication.h/cpp       # Base application class
-│   │   ├── ksComponent.h/cpp        # Base component class
-│   │   ├── ksAppRotator.h           # Application rotator
-│   │   ├── ksRtti.h                # Custom RTTI system
-│   │   └── ksConstants.h/cpp       # Framework constants
+│   │   ├── ksComponent.h/cpp         # Base component class
+│   │   ├── ksAppRotator.h            # Application rotator
+│   │   ├── ksRtti.h                  # Custom RTTI system
+│   │   └── ksConstants.h/cpp         # Framework constants
 │   │
 │   ├── Components (ksf/comp/)
-│   │   ├── ksWifiConnector.h/cpp    # WiFi connection management
-│   │   ├── ksWifiConfigurator.h/cpp # WiFi provisioning
-│   │   ├── ksMqttConnector.h/cpp    # MQTT client
-│   │   ├── ksMqttConfigProvider.h  # MQTT configuration
-│   │   ├── ksDevicePortal.h/cpp     # Web portal
-│   │   ├── ksDevStatMqttReporter.h  # Device status
-│   │   ├── ksLed.h/cpp             # LED control
-│   │   ├── ksResetButton.h/cpp      # Reset button
-│   │   └── ksConfigProvider.h       # Config base class
+│   │   ├── ksWifiConnector.h/cpp     # WiFi connection management
+│   │   ├── ksWifiConfigurator.h/cpp  # WiFi provisioning
+│   │   ├── ksMqttConnector.h/cpp     # MQTT client
+│   │   ├── ksMqttConfigProvider.h    # MQTT configuration
+│   │   ├── ksDevicePortal.h/cpp      # Web portal
+│   │   ├── ksDevStatMqttReporter.h   # Device status
+│   │   ├── ksLed.h/cpp               # LED control
+│   │   ├── ksResetButton.h/cpp       # Reset button
+│   │   └── ksConfigProvider.h        # Config base class
 │   │
 │   ├── Event System (ksf/evt/)
-│   │   ├── ksEvent.h               # Event implementation
-│   │   ├── ksEventHandle.h         # Event handle management
-│   │   └── ksEventInterface.h      # Event interface
+│   │   ├── ksEvent.h                 # Event implementation
+│   │   ├── ksEventHandle.h           # Event handle management
+│   │   └── ksEventInterface.h        # Event interface
 │   │
 │   ├── Utilities (ksf/misc/)
-│   │   ├── ksConfig.h              # Configuration files
-│   │   ├── ksSimpleTimer.h          # Timer utility
-│   │   ├── ksCertUtils.h           # Certificate utilities
-│   │   └── ksWSServer.h            # WebSocket server
+│   │   ├── ksConfig.h                # Configuration files
+│   │   ├── ksSimpleTimer.h           # Timer utility
+│   │   ├── ksCertUtils.h             # Certificate utilities
+│   │   └── ksWSServer.h              # WebSocket server
 │   │
 │   └── Resources (ksf/res/)
-│       └── otaWebpage              # OTA update HTML
+│       └── otaWebpage                # OTA update HTML
 │
-└── ksIotFrameworkLib.h              # Main include header
+└── ksIotFrameworkLib.h               # Main include header
 ```
 
 ---
@@ -204,7 +203,7 @@ app = new ConfigApp(); // Switch to config
       │
       ▼
 ┌──────────┐
-│ Deleted  │  memory freed
+│  Deleted │  memory freed
 └──────────┘
 ```
 
